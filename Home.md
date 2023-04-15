@@ -49,26 +49,26 @@ Hardware: Virtual or physical
 Internet connection: big or biggest, & multiple
 For testing purposes moving or building virtual images will be incredibly time-consuming. If you are on a tight deadline you must have a back up Internet connection.
 * LAB Topics- Can you do?
-	WAF
-	Firewall
-		Rules writing
-	VLAN
-	Netstat & Grep CMD
-	Review of website certificates
-	    https://kinsta.com/knowledgebase/err_ssl_version_or_cipher_mismatch/
-	VMware- UEFI/BIOS configuration
-	MDM software log review
-	SIEM log review
-	Stega as a DRM solution
-	NIX vmstat procs reading headings review
-	Review web server log
-	Nmap
-	Network traffic log review
-	  Order of INR
-	NIX configuration
-	Review Email headers
-	Directory Traversal and Command Injection attack - rain forrest puppy
-	Review and prioritize patching report
+<br>WAF
+<br>Firewall
+<br><br>Rules writing
+<br>VLAN
+<br>Netstat & Grep CMD
+<br>Review of website certificates
+<br>    https://kinsta.com/knowledgebase/err_ssl_version_or_cipher_mismatch/
+<br>VMware- UEFI/BIOS configuration
+<br>MDM software log review
+<br>SIEM log review
+<br>Stega as a DRM solution
+<br>NIX vmstat procs reading headings review
+<br>Review web server log
+<br>Nmap
+<br>Network traffic log review
+<br>  Order of INR
+<br>NIX configuration
+<br>Review Email headers
+<br>Directory Traversal and Command Injection attack - rain forrest puppy
+<br>Review and prioritize patching report
 
 * LAB thought process
 <p><b><h2>For every lab that you do, answer the following questions:<h2></b>
